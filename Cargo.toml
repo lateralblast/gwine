@@ -1,0 +1,17 @@
+[package]
+name = "gwine"
+version = "0.3.6"
+edition = "2021"
+description = "Rust port of the goodwe Python library for local-network access to GoodWe solar inverters"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/lateralblast/gwine"
+keywords = ["goodwe", "solar", "inverter", "modbus"]
+categories = ["hardware-support", "network-programming"]
+publish = false
+
+[lib]
+name = "goodwe"
+path = "src/lib.rs"
+
+[dependencies]

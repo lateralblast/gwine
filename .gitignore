@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+.venv/
+rust/target/
+rust/target-nomkv/
+rust/target-nolgpl/
+rust/mau-gui/gen/
+.DS_Store
+APPSTORE.md
+CI.md
+RELEASE.md
+BUILD.md
+target/
+
+# Local release helper: kept in the working tree, never committed
+gwine-release.sh
