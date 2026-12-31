@@ -20,3 +20,20 @@ target/
 
 # Local release helper: kept in the working tree, never committed
 gwine-release.sh
+
+# Credentials: never commit these (the no_credentials_in_the_repo test and the release script check for them)
+.env
+.env.*
+.netrc
+.npmrc
+.pypirc
+id_rsa
+id_ed25519
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.kdbx
+settings.local.json

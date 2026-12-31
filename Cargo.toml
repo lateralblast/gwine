@@ -1,6 +1,6 @@
 [package]
 name = "gwine"
-version = "0.3.6"
+version = "0.3.7"
 edition = "2021"
 description = "Rust port of the goodwe Python library for local-network access to GoodWe solar inverters"
 license = "MIT"

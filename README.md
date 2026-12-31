@@ -1,6 +1,6 @@
 # gwine
 
-Version: 0.3.6
+Version: 0.3.7
 
 Rust port of the Python [`goodwe`](https://pypi.org/project/goodwe/) library for reading GoodWe solar inverters over the local network.
 
@@ -36,6 +36,7 @@ This is a port in progress. Each row says what is ported and whether it has been
 | DT, MS, D-NS and XS family | Ported. Untested on hardware | 0.2.5 |
 | Writes: settings, clock, export limit, battery DoD, operation and EMS modes, ES restart | Ported. Untested on hardware | 0.2.4 |
 | TCP keep-alive | Opt-in. No OS keep-alive option | 0.3.6 |
+| Credential check (`cargo test` and the release script) | Added | 0.3.7 |
 
 ## Tested with
 
@@ -176,10 +177,10 @@ From git, pinned to a release tag:
 
 ```toml
 [dependencies]
-gwine = { git = "https://github.com/lateralblast/gwine", tag = "v0.3.6" }
+gwine = { git = "https://github.com/lateralblast/gwine", tag = "v0.3.7" }
 ```
 
-The release script names each tag `v` plus the version, so the tag for this release is `v0.3.6`. A tag exists only once its release is committed. If the tag you want does not exist yet, pin a commit instead:
+The release script names each tag `v` plus the version, so the tag for this release is `v0.3.7`. A tag exists only once its release is committed. If the tag you want does not exist yet, pin a commit instead:
 
 ```toml
 [dependencies]
@@ -196,7 +197,7 @@ gwine = { path = "../gwine" }
 `cargo add` writes the git entry for you:
 
 ```sh
-cargo add gwine --git https://github.com/lateralblast/gwine --tag v0.3.6
+cargo add gwine --git https://github.com/lateralblast/gwine --tag v0.3.7
 ```
 
 The crate has no dependencies of its own. Nothing is behind a feature flag. To check that it works with your inverter, run the example:

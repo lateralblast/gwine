@@ -6,6 +6,18 @@ project uses the versioning rules described in the repository conventions.
 
 ## [Unreleased]
 
+## [0.3.7] - 2026-12-31
+
+### Added
+
+- Credential check that blocks keys, tokens and passwords in the repo.
+- `.gitignore` entries for credential file names, so they are not committed.
+- `gwine-release.sh` refuses to commit a file that matches the same checks.
+
+### Changed
+
+- The version test also checks that the README's git examples name the tag for the current version, and that every CHANGELOG version is one rule step after the previous one.
+
 ## [0.3.6] - 2026-12-31
 
 ### Added

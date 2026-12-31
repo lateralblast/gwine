@@ -16,6 +16,7 @@ Status: `[ ]` open, `[~]` in progress, `[x]` done.
 
 ## Done
 
+- [x] Credential check: `no_credentials_in_the_repo` test, credential file names in `.gitignore`, and the release script refuses credentials (0.3.7).
 - [x] `set_operation_mode` and `set_ems_mode` with the eco-mode and schedule encodings, for ET and ES (0.3.4, 0.3.5).
 - [x] TCP keep-alive for Modbus TCP, opt-in with `with_keep_alive` (0.3.6). The OS keep-alive option is not set (std has no API for it).
 - [x] Blocking API kept; no async feature (decision recorded in RESEARCH.md).
